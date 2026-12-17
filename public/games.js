@@ -366,7 +366,7 @@
 					return;
 				}
 				mode = 0;
-				showLoading("No proxy here (set your server in Settings). Loading " + game.name + " directly…", false);
+				showLoading("No proxy available. Loading " + game.name + " directly…", false);
 			}
 		}
 		const list = methods();
